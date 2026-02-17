@@ -1,0 +1,12 @@
+{
+  "name": "@jupyterlab/core-meta",
+  "version": "4.5.3",
+  "description": "JupyterLab core metadata for builder",
+  "license": "MIT",
+  "files": [
+    "core.package.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
